@@ -1,0 +1,47 @@
+body {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.battery {
+	margin-top: 100px;
+	display: flex;
+	align-items: center;
+	gap: 0;
+}
+.battery_body {
+	height: 100px;
+	width: 300px;
+	border: 5px solid black;
+}
+.battery_connector {
+	height: 35px;
+	width: 10px;
+	background-color: black;
+}
+.battery_charge {
+	height: 100%;
+	width: 0%;
+	background-color: red;
+	animation: 1.5s linear 0s infinite charging; 
+}
+
+@keyframes charging {
+	0% {
+		background-color: red;
+		width: 0%;
+	}
+	33% {
+		background-color: yellow;
+		width: 33%;
+	}
+	77% {
+		background-color: green;
+		width: 77%;
+	}
+	100% {
+		background-color: green;
+		width: 100%;
+	}
+}
